@@ -1,0 +1,6 @@
+{
+  "name": "Furbo Support Copilot",
+  "description": "AI-powered tool for Furbo customer service to summarize tickets and generate smart replies for Zendesk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
